@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_holt_winters_spectra",
+  "source_file": "new holt winter b.sas",
+  "source_blob_sha": "8bb5808501fba3a7b0e492f34e2eaf325f1eedd4",
+  "source_commit": "02881d8fa7a987433f2c636760b90fe0a2dacea4",
+  "notes": "Holt-Winters PROC FORECAST on the 52-month beer series (values from beer.gdt); only the first line (libname to a local UNC path) replaced by a work-library stand-in in autoexec.sas."
+}

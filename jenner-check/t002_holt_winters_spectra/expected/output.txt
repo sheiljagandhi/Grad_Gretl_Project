@@ -1,0 +1,252 @@
+                                                   The Jenner System             08:47 Thursday, December 31, 2026     1
+
+                                                  Obs    myid     beer
+
+                                                    1      1     18705
+                                                    2      2     20232
+                                                    3      3     20467
+                                                    4      4     22123
+                                                    5      5     25036
+                                                    6      6     26839
+                                                    7      7     29640
+                                                    8      8     30935
+                                                    9      9     28278
+                                                   10     10     24235
+                                                   11     11     22370
+                                                   12     12     21224
+                                                   13     13     21061
+                                                   14     14     19598
+                                                   15     15     21463
+                                                   16     16     23287
+                                                   17     17     24065
+                                                   18     18     27447
+                                                   19     19     30413
+                                                   20     20     32307
+                                                   21     21     32974
+                                                   22     22     29973
+                                                   23     23     23986
+                                                   24     24     26953
+                                                   25     25     24250
+                                                   26     26     23518
+                                                   27     27     20816
+                                                   28     28     23743
+                                                   29     29     25152
+                                                   30     30     28804
+                                                   31     31     31158
+                                                   32     32     31540
+                                                   33     33     32849
+                                                   34     34     33748
+                                                   35     35     31910
+                                                   36     36     27609
+                                                   37     37     25170
+                                                   38     38     24040
+                                                   39     39     25368
+                                                   40     40     21260
+                                                   41     41     24109
+                                                   42     42     26320
+                                                   43     43     27701
+                                                   44     44     34502
+                                                   45     45     33297
+                                                   46     46     31252
+                                                   47     47     35173
+                                                   48     48     36207
+                                                   49     49     31511
+                                                   50     50     28560
+                                                   51     51     26828
+                                                   52     52     26660
+
+                                                   The Jenner System             08:47 Thursday, December 31, 2026     2
+
+                                     Obs    myid    _TYPE_      _LEAD_        beer
+
+                                       1      1     ACTUAL         0      18705.00
+                                       2      1     FORECAST       0      16653.42
+                                       3      2     ACTUAL         0      20232.00
+                                       4      2     FORECAST       0      17417.60
+                                       5      3     ACTUAL         0      20467.00
+                                       6      3     FORECAST       0      19408.63
+                                       7      4     ACTUAL         0      22123.00
+                                       8      4     FORECAST       0      21759.63
+                                       9      5     ACTUAL         0      25036.00
+                                      10      5     FORECAST       0      24084.39
+                                      11      6     ACTUAL         0      26839.00
+                                      12      6     FORECAST       0      27292.83
+                                      13      7     ACTUAL         0      29640.00
+                                      14      7     FORECAST       0      30502.11
+                                      15      8     ACTUAL         0      30935.00
+                                      16      8     FORECAST       0      32323.49
+                                      17      9     ACTUAL         0      28278.00
+                                      18      9     FORECAST       0      31422.32
+                                      19     10     ACTUAL         0      24235.00
+                                      20     10     FORECAST       0      27580.10
+                                      21     11     ACTUAL         0      22370.00
+                                      22     11     FORECAST       0      23226.83
+                                      23     12     ACTUAL         0      21224.00
+                                      24     12     FORECAST       0      24190.57
+                                      25     13     ACTUAL         0      21061.00
+                                      26     13     FORECAST       0      19639.09
+                                      27     14     ACTUAL         0      19598.00
+                                      28     14     FORECAST       0      20179.70
+                                      29     15     ACTUAL         0      21463.00
+                                      30     15     FORECAST       0      21225.20
+                                      31     16     ACTUAL         0      23287.00
+                                      32     16     FORECAST       0      23171.79
+                                      33     17     ACTUAL         0      24065.00
+                                      34     17     FORECAST       0      25253.00
+                                      35     18     ACTUAL         0      27447.00
+                                      36     18     FORECAST       0      27717.07
+                                      37     19     ACTUAL         0      30413.00
+                                      38     19     FORECAST       0      30690.20
+                                      39     20     ACTUAL         0      32307.00
+                                      40     20     FORECAST       0      32362.64
+                                      41     21     ACTUAL         0      32974.00
+                                      42     21     FORECAST       0      31439.60
+                                      43     22     ACTUAL         0      29973.00
+                                      44     22     FORECAST       0      28400.46
+                                      45     23     ACTUAL         0      23986.00
+                                      46     23     FORECAST       0      25103.96
+                                      47     24     ACTUAL         0      26953.00
+                                      48     24     FORECAST       0      25899.58
+                                      49     25     ACTUAL         0      24250.00
+                                      50     25     FORECAST       0      22376.53
+                                      51     26     ACTUAL         0      23518.00
+                                      52     26     FORECAST       0      22985.23
+                                      53     27     ACTUAL         0      20816.00
+                                      54     27     FORECAST       0      24366.62
+                                      55     28     ACTUAL         0      23743.00
+                                      56     28     FORECAST       0      25555.07
+                                      57     29     ACTUAL         0      25152.00
+                                      58     29     FORECAST       0      27164.60
+                                      59     30     ACTUAL         0      28804.00
+                                      60     30     FORECAST       0      29449.87
+                                      61     31     ACTUAL         0      31158.00
+                                      62     31     FORECAST       0      32289.45
+                                      63     32     ACTUAL         0      31540.00
+                                      64     32     FORECAST       0      33724.71
+                                      65     33     ACTUAL         0      32849.00
+                                      66     33     FORECAST       0      32321.68
+                                      67     34     ACTUAL         0      33748.00
+                                      68     34     FORECAST       0      28944.74
+                                      69     35     ACTUAL         0      31910.00
+                                      70     35     FORECAST       0      26113.46
+                                      71     36     ACTUAL         0      27609.00
+                                      72     36     FORECAST       0      28443.82
+                                      73     37     ACTUAL         0      25170.00
+                                      74     37     FORECAST       0      24603.16
+                                      75     38     ACTUAL         0      24040.00
+                                      76     38     FORECAST       0      24898.00
+                                      77     39     ACTUAL         0      25368.00
+                                      78     39     FORECAST       0      25811.17
+                                      79     40     ACTUAL         0      21260.00
+                                      80     40     FORECAST       0      27726.08
+                                      81     41     ACTUAL         0      24109.00
+                                      82     41     FORECAST       0      28339.13
+                                      83     42     ACTUAL         0      26320.00
+                                      84     42     FORECAST       0      30133.56
+                                      85     43     ACTUAL         0      27701.00
+                                      86     43     FORECAST       0      32154.82
+                                      87     44     ACTUAL         0      34502.00
+                                      88     44     FORECAST       0      32651.67
+                                      89     45     ACTUAL         0      33297.00
+                                      90     45     FORECAST       0      32013.02
+                                      91     46     ACTUAL         0      31252.00
+                                      92     46     FORECAST       0      28822.47
+                                      93     47     ACTUAL         0      35173.00
+                                      94     47     FORECAST       0      25372.73
+                                      95     48     ACTUAL         0      36207.00
+                                      96     48     FORECAST       0      28135.22
+                                      97     49     ACTUAL         0      31511.00
+                                      98     49     FORECAST       0      26206.70
+                                      99     50     ACTUAL         0      28560.00
+                                     100     50     FORECAST       0      27561.54
+
+                                                   The Jenner System             08:47 Thursday, December 31, 2026     3
+
+                                            Obs    myid     beer    forebeer
+
+                                              1      1     18705    16653.42
+                                              2      2     20232    17417.60
+                                              3      3     20467    19408.63
+                                              4      4     22123    21759.63
+                                              5      5     25036    24084.39
+                                              6      6     26839    27292.83
+                                              7      7     29640    30502.11
+                                              8      8     30935    32323.49
+                                              9      9     28278    31422.32
+                                             10     10     24235    27580.10
+                                             11     11     22370    23226.83
+                                             12     12     21224    24190.57
+                                             13     13     21061    19639.09
+                                             14     14     19598    20179.70
+                                             15     15     21463    21225.20
+                                             16     16     23287    23171.79
+                                             17     17     24065    25253.00
+                                             18     18     27447    27717.07
+                                             19     19     30413    30690.20
+                                             20     20     32307    32362.64
+                                             21     21     32974    31439.60
+                                             22     22     29973    28400.46
+                                             23     23     23986    25103.96
+                                             24     24     26953    25899.58
+                                             25     25     24250    22376.53
+                                             26     26     23518    22985.23
+                                             27     27     20816    24366.62
+                                             28     28     23743    25555.07
+                                             29     29     25152    27164.60
+                                             30     30     28804    29449.87
+                                             31     31     31158    32289.45
+                                             32     32     31540    33724.71
+                                             33     33     32849    32321.68
+                                             34     34     33748    28944.74
+                                             35     35     31910    26113.46
+                                             36     36     27609    28443.82
+                                             37     37     25170    24603.16
+                                             38     38     24040    24898.00
+                                             39     39     25368    25811.17
+                                             40     40     21260    27726.08
+                                             41     41     24109    28339.13
+                                             42     42     26320    30133.56
+                                             43     43     27701    32154.82
+                                             44     44     34502    32651.67
+                                             45     45     33297    32013.02
+                                             46     46     31252    28822.47
+                                             47     47     35173    25372.73
+                                             48     48     36207    28135.22
+                                             49     49     31511    26206.70
+                                             50     50     28560    27561.54
+
+                                                   The Jenner System             08:47 Thursday, December 31, 2026     4
+
+                                                 The CONTENTS Procedure
+
+                          Data Set Name        WORK.MYSPECTRA         Observations          27
+                          Member Type          DATA                   Variables             2
+                          Engine               PARQUET                Indexes               0
+                          Created              12/31/2026 08:47:07    Observation Length    16
+                          Last Modified        12/31/2026 08:47:07    Deleted Observations  0
+                          Protection                                  Compressed            NO
+                          Data Set Type                               Sorted                NO
+                          Label
+                          Encoding             utf-8  Unicode (UTF-8)
+
+
+                                            Engine/Host Dependent Information
+
+Data Set Page Size  8192
+Max Obs per Page    506
+Filename            /tmp/work/r_0bbc4eeafac742598c98f6008f3cb11a/work/41abb40c-4e5c-4864-9b24-ae493407736c/myspectra.par
+                    quet
+Release Created     1.5.150
+Host Created        LINUX
+Inode Number        2191468
+Access Permission   rw-r--r--
+File Size (bytes)   1996
+
+
+                                       Alphabetic List of Variables and Attributes
+
+                                 #    Variable    Type    Len    Label
+
+                                 1    FREQ        Num       8    Frequency from 0 to PI
+                                 2    PERIOD      Num       8    Period
+

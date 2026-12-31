@@ -1,0 +1,150 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3          /* stand-in for mylib.beer (the author's local library), values from beer.gdt */
+4          libname mylib (work);
+NOTE: Libref MYLIB was successfully assigned as follows:
+      Levels:           1
+      Engine(1):        PARQUET
+      Physical Name(1): /tmp/work/r_5abe0914905f43c8a5cd760b30377c56/work/b3723268-4ed1-4cfb-a435-4da7da8ee887
+5          data mylib.beer;
+6            input beer @@;
+7            datalines;
+60         ;
+61         run;
+
+NOTE: Jenner went to a new line when the INPUT statement reached past the end of a line.
+NOTE: The data set MYLIB.BEER has 52 observations and 1 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+62
+63         /* grab the data set and create a sequential obs number using the _N_ SAS system variable*/
+64         data mytemp;
+65         set mylib.beer;
+66         myid=  _N_;
+67         run;
+
+NOTE: There were 52 observations read from the data set MYLIB.BEER.
+NOTE: The data set WORK.MYTEMP has 52 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+68         /* see the pretty data */
+69         proc print data=mytemp;
+70         var myid beer;
+71         run;
+
+NOTE: There were 52 observations read from the data set WORK.MYTEMP.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+72         /* now run the holt winter forecast model - use model type 2 - trend plus seasonality */
+73         proc forecast data=mytemp
+74         method=addwinters
+75         trend=2
+76         lead=12
+77         weight=(0.20 0.10 0.05)
+78         out=myholt outfull
+79         seasons=12;
+80         id myid;
+81         var beer;
+82         run;
+NOTE: The data set WORK.MYHOLT has 140 observations and 4 variables.
+NOTE: PROCEDURE FORECAST used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+83         /* print the data out so you can sniff it */
+84         proc print data=myholt;
+85         run;
+
+NOTE: There were 100 observations read from the data set WORK.MYHOLT.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+86         /* now grab just the actual data points and put them in a temp data set */
+87         data actual;
+88         set myholt;
+89         if _type_='ACTUAL';
+90         run;
+
+NOTE: There were 100 observations read from the data set WORK.MYHOLT.
+NOTE: The data set WORK.ACTUAL has 50 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+91         /* now grab the forecasts, rename the beer variable so you can merge it next */
+92         data myfore;
+93         set myholt;
+94         if _type_ = 'FORECAST';
+95         rename beer=forebeer;
+96         run;
+
+NOTE: There were 100 observations read from the data set WORK.MYHOLT.
+NOTE: The data set WORK.MYFORE has 50 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+97         /* so now merge the actual and forecasts into the same data set via myid */
+98         data merged;
+99         merge actual myfore;
+100        by myid;
+101        run;
+
+NOTE: There were 50 observations read from the data set WORK.ACTUAL.
+NOTE: There were 50 observations read from the data set WORK.MYFORE.
+NOTE: The data set WORK.MERGED has 50 observations and 5 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+102        /* show the pretty actual and forecast data side by side */
+103        proc print data=merged;
+104        var myid beer forebeer;
+105        run;
+
+NOTE: There were 50 observations read from the data set WORK.MERGED.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+106        /* make a pretty plot of actual and forecasts */
+107        proc sgplot data=merged;
+108        series x=myid y=beer / markers;
+109        series x=myid y=forebeer /markers;
+110        run;
+NOTE: Listing image output written to ./ods_output/sgplot.svg.
+NOTE: PROCEDURE SGPLOT used (Total process time):
+      real time           0.05 seconds
+      cpu time            0.05 seconds
+      
+
+111        proc spectra data=mytemp;
+112        var beer;
+113        run;
+NOTE: The data set WORK.DATA1 has 27 observations and 2 variables.
+NOTE: PROCEDURE SPECTRA used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+114
+115
+116
+117
